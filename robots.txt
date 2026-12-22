@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://guro.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:4e6156b1eacde85aa7c3254a8a229a2ce9ae5bb8cd3c76d76f997caa899415f1:ANvGM16H7lreemQleAEgWQ==
